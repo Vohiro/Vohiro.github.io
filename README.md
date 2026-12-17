@@ -1,10 +1,10 @@
-# Vohiro David - My Data Portfolio
+# Vohiro David - Data Portfolio
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+A one-page data portfolio website.
 
 ## About This Portfolio Template
 
-This portfolio is designed to demonstrate skills in:
+This portfolio demonstrate skills in:
 - Data visualization and storytelling
 - Data modeling and analysis
 - Creating interactive, professional dashboards
